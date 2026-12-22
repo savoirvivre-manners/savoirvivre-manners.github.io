@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Savoir Vivre : apprendre les bonnes manières</title>
+<meta name="claude:search" content="An app that teaches good manners (savoir-vivre) in French, Darija, English and Polish. Ten short lessons shown as blue and white plates, each with a quiz, plus a set-the-table game, customs in eight countries, polite phrases and a diploma.">
+<meta name="description" content="10 leçons courtes, 30 questions et un jeu pour apprendre les bonnes manières. Français, English, الدارجة, Polski.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Savoir Vivre">
+<meta name="theme-color" content="#1d3a8f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231d3a8f'/%3E%3Ccircle cx='50' cy='50' r='32' fill='%23fff'/%3E%3Ccircle cx='50' cy='50' r='21' fill='none' stroke='%231d3a8f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Figtree:wght@400;600;800&family=El+Messiri:wght@700&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blue:#1d3a8f;
+  --link:#1d3a8f;
+  --red:#c8372d;
+  --ok:#1b7a4b;
+  --cloth:#e6ecf6;
+  --weave:#dbe3f1;
+  --card:#fff;
+  --ink:#141b33;
+  --muted:#4d5876;
+  --line:#c9d4e8;
+  --plate:#fff;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html,
+body {
+  margin: 0;
+}
+body {
+  font:
+    17px/1.5 Figtree,
+    Cairo,
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+  background:
+    var(--cloth) repeating-linear-gradient(
+      90deg,
+      var(--weave) 0 28px,
+      transparent 28px 56px);
+  min-height: 100vh;
+}
+h1,
+h2,
+h3 {
+  font-family:
+    "Yeseva One",
+    "El Messiri",
+    Georgia,
+    serif;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+[lang=ary] h1,
+[lang=ary] h2,
+[lang=ary] h3 {
+  font-family:
+    "El Messiri",
+    Cairo,
+    serif;
+  font-weight: 700;
+  line-height: 1.4;
+}
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+header {
+  background: #1d3a8f;
+  color: #fff;
+  padding: calc(env(safe-area-inset-top) + 12px) 16px 12px;
+}
+.bar {
+  max-width: 688px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.bar h1 {
+  font-family:
+    "Yeseva One",
+    Georgia,
+    serif !important;
+  font-weight: 400 !important;
+  font-size: 25px;
+}
+.bar a {
+  color: inherit;
+  text-decoration: none;
+}
+#lang {
+  margin-inline-start: auto;
+  min-height: 44px;
+  border: 1px solid #fff9;
+  border-radius: 22px;
+  background: #1d3a8f;
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 16px;
+}
+main {
+  max-width: 720px;
+  margin: auto;
+  padding: 18px 16px calc(env(safe-area-inset-bottom) + 40px);
+}
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 18px;
+  margin: 0 0 16px;
+  border: 1px solid var(--line);
+}
+.lead {
+  font-size: 26px;
+  margin: 4px 0 16px;
+}
+.tip b {
+  color: var(--link);
+}
+.tip h2 {
+  font-size: 20px;
+  margin: 2px 0 4px;
+}
+.tip p {
+  margin: 0;
+  color: var(--muted);
+}
+.sec {
+  font-size: 23px;
+  margin: 26px 0 2px;
+}
+.sub {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+.plates {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+  gap: 16px 12px;
+}
+.pl {
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: center;
+  display: block;
+  width: 100%;
+}
+.disc {
+  display: grid;
+  place-items: center;
+  width: 124px;
+  height: 124px;
+  border-radius: 50%;
+  margin: 0 auto 8px;
+  background: var(--plate);
+  border: 7px solid var(--blue);
+  position: relative;
+  font-size: 42px;
+  line-height: 1;
+  box-shadow: 0 5px 12px rgba(20, 35, 80, .2);
+}
+.disc::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  bottom: 9px;
+  left: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--blue);
+  opacity: .45;
+}
+.pl b {
+  display: block;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.st {
+  color: var(--muted);
+  letter-spacing: 3px;
+  font-size: 18px;
+}
+.st i {
+  font-style: normal;
+  color: var(--red);
+}
+.row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  text-align: start;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 14px 16px;
+  margin: 0 0 10px;
+  min-height: 64px;
+}
+.row > span:first-child {
+  font-size: 30px;
+  line-height: 1;
+}
+.row b,
+.row small {
+  display: block;
+}
+.row small {
+  color: var(--muted);
+  font-size: 15px;
+}
+.back {
+  border: 0;
+  background: none;
+  color: var(--link);
+  font-weight: 800;
+  padding: 8px 0;
+  min-height: 44px;
+}
+.title {
+  font-size: 30px;
+  margin: 2px 0 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+ol li {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+ol li:first-child {
+  border: 0;
+  padding-top: 0;
+}
+ol li:last-child {
+  padding-bottom: 0;
+}
+ol h3 {
+  font-size: 20px;
+  color: var(--link);
+  margin-bottom: 3px;
+}
+ol p {
+  margin: 0;
+}
+.go {
+  display: block;
+  width: 100%;
+  min-height: 54px;
+  border: 0;
+  border-radius: 27px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 800;
+  font-size: 18px;
+  padding: 12px 20px;
+  margin: 0 0 10px;
+}
+.go.alt {
+  background: var(--card);
+  color: var(--link);
+  border: 2px solid var(--link);
+}
+.quest {
+  font-size: 23px;
+  margin: 4px 0 16px;
+}
+.op {
+  display: block;
+  width: 100%;
+  text-align: start;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 13px 16px;
+  margin: 0 0 10px;
+  min-height: 54px;
+  font-weight: 600;
+}
+.op:disabled {
+  color: var(--ink);
+  opacity: 1;
+  cursor: default;
+}
+.op.y {
+  border-color: var(--ok);
+}
+.op.n {
+  border-color: var(--red);
+}
+.op.y::before {
+  content: "✓ ";
+  color: var(--ok);
+  font-weight: 800;
+}
+.op.n::before {
+  content: "✕ ";
+  color: var(--red);
+  font-weight: 800;
+}
+.fb {
+  margin: 14px 0;
+}
+.fb b {
+  display: block;
+}
+.big {
+  font-size: 54px;
+  text-align: center;
+  letter-spacing: 8px;
+  color: var(--muted);
+}
+.big i {
+  font-style: normal;
+  color: var(--red);
+}
+.center {
+  text-align: center;
+}
+#scene {
+  display: block;
+  width: 100%;
+  background: #24439c;
+  border-radius: 18px;
+  touch-action: manipulation;
+}
+#scene .slot {
+  cursor: pointer;
+}
+#scene .slot rect {
+  fill: rgba(255, 255, 255, .12);
+  stroke: #fff;
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+#scene .slot.f rect {
+  fill: none;
+  stroke: none;
+}
+#scene .slot.f {
+  cursor: default;
+}
+#scene .slot:focus-visible {
+  outline: none;
+}
+#scene .slot:focus-visible rect {
+  stroke: #ffd45c;
+  stroke-width: 3;
+}
+.tray {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(98px, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+.it {
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 8px 6px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  min-height: 92px;
+}
+.it svg {
+  display: block;
+  margin: 0 auto 4px;
+  height: 46px;
+  width: 46px;
+  background: #24439c;
+  border-radius: 10px;
+}
+.it[aria-pressed=true] {
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px var(--red);
+}
+.say {
+  min-height: 52px;
+  margin: 12px 0 0;
+  font-weight: 600;
+}
+.world h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+.world ul {
+  margin: 0;
+  padding-inline-start: 20px;
+}
+.world li {
+  margin: 5px 0;
+}
+.wd {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+}
+.wd span {
+  flex: 1;
+}
+.wd small {
+  width: 26px;
+  color: var(--muted);
+  font-weight: 800;
+}
+.wd:first-child span {
+  font-weight: 800;
+  font-size: 19px;
+}
+.wd button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: none;
+  flex: none;
+}
+label {
+  display: block;
+  font-weight: 800;
+}
+input {
+  display: block;
+  width: 100%;
+  min-height: 50px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  padding: 8px 14px;
+  margin: 6px 0 14px;
+  background: var(--card);
+}
+#dimg {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 14px;
+}
+.legal {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 24px 0 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --link:#a9bfff;
+    --red:#d9483d;
+    --ok:#5fcf97;
+    --cloth:#0d1326;
+    --weave:#111930;
+    --card:#182140;
+    --ink:#edf1fc;
+    --muted:#a9b4d2;
+    --line:#33406b;
+    --plate:#edf1fc;
+  }
+  .disc {
+    border-color: #4666cf;
+  }
+  .st i,
+  .big i {
+    color: #ff8175;
+  }
+}
+</style>
+</head>
+<body>
+<header><div class="bar"><h1><a href="#" id="homeLink">Savoir Vivre</a></h1>
+<select id="lang" aria-label="Langue / Language"><option value="fr">Français</option><option value="ary">الدارجة</option><option value="en">English</option><option value="pl">Polski</option></select></div></header>
+<main id="m" tabindex="-1" style="outline:0"><p>Chargement… Si rien ne s’affiche, ouvrez ce fichier dans Chrome ou Safari.<br>If nothing appears, open this file in Chrome or Safari.</p></main>
+<script>
+const NAME = "Savoir Vivre";
+const C = {};
+C.fr = {
+  ui: { tag: "Les bonnes manières, une assiette à la fois", tip: "Le conseil du jour", menu: "Le menu des leçons", menuS: "Lisez 5 règles, puis répondez à 3 questions.", more: "Pour s’entraîner", game: "Dresser la table", gameS: "Placez chaque objet au bon endroit", world: "Autour du monde", worldS: "Ce qui se fait dans 8 pays", words: "Les mots magiques", wordsS: "10 phrases polies en 4 langues", back: "Retour", next: "Suivant", quiz: "Passer aux questions", q: "Question", good: "Exact.", bad: "Pas tout à fait.", done: "Leçon terminée", score: "{a} bonnes réponses sur 3", retry: "Refaire les questions", home: "Retour au menu", stars: "étoiles", dip: "Mon diplôme", dipS: "Obtenez au moins 2 étoiles dans chaque leçon", dipReady: "Votre diplôme est prêt", name: "Votre nom", save: "Enregistrer l’image", dipT: "Diplôme de savoir-vivre", dipB: "a terminé les dix leçons de bonnes manières", pick: "Touchez un objet, puis sa place sur la table.", right: "Bien placé : {x}.", wrong: "Pas ici. Essayez une autre place.", win: "La table est parfaite.", winS: "Erreurs : {e}", again: "Recommencer", clue: "Astuce : fourchettes à gauche, couteau et cuillère à droite, lame vers l’assiette.", share: "Partager l’appli", shareT: "J’apprends le savoir-vivre avec cette appli :", legal: "Les usages changent selon les familles et les régions. En cas de doute, observez votre hôte et demandez gentiment.", here: "Placer ici", copied: "Lien copié", listen: "Écouter" },
+  items: ["Fourchette", "Couteau", "Cuillère à soupe", "Verre à eau", "Assiette à pain", "Serviette", "Cuillère à dessert"],
+  t: [
+    {
+      n: "Saluer",
+      r: [["Dites bonjour en premier", "En entrant dans un magasin, une salle d’attente ou un ascenseur, un simple bonjour met tout le monde à l’aise."], ["Regardez la personne", "Un regard et un petit sourire comptent autant que les mots."], ["Laissez l’autre choisir le contact", "Certains serrent la main, d’autres font la bise ou posent la main sur le cœur. Suivez leur geste, sans insister."], ["Présentez les gens entre eux", "Dites les deux noms et un petit détail : cela leur donne un sujet de conversation."], ["Dites au revoir avant de partir", "Partir sans un mot peut sembler froid, même quand on est pressé."]],
+      q: [["Vous entrez dans une petite boulangerie. Que faites-vous d’abord ?", "Je dis bonjour", "Je demande le prix", "J’attends qu’on me parle", "Le bonjour vient avant la demande, surtout en France."], ["Vous tendez la main, mais la personne pose la sienne sur son cœur.", "Je fais le même geste en souriant", "Je laisse ma main tendue", "Je prends sa main", "C’est une salutation respectueuse. On n’oblige jamais à un contact."], ["Votre ami ne connaît pas votre collègue. Que dites-vous ?", "Leurs deux noms et un petit détail", "Rien, ils se débrouilleront", "Seulement le nom de mon ami", "Présenter les deux évite un silence gênant."]]
+    },
+    {
+      n: "À table",
+      r: [["Attendez avant de commencer", "On commence quand tout le monde est servi ou quand l’hôte donne le signal."], ["La serviette va sur les genoux", "Tamponnez vos lèvres avec, surtout avant de boire. Elle ne sert pas de mouchoir."], ["De l’extérieur vers l’assiette", "S’il y a plusieurs couverts, prenez d’abord ceux qui sont le plus loin de l’assiette."], ["Bouche fermée, petites bouchées", "Finissez d’avaler avant de parler. Personne ne vous reprochera une pause."], ["Couverts parallèles à la fin", "Posés côte à côte dans l’assiette, ils disent que vous avez terminé."]],
+      q: [["Il y a deux fourchettes à gauche. Laquelle prendre en premier ?", "Celle de l’extérieur", "Celle près de l’assiette", "La plus grande", "On avance de l’extérieur vers l’assiette, plat après plat."], ["Le sel est loin de vous.", "Je demande qu’on me le passe", "Je tends le bras devant mon voisin", "Je me lève pour le prendre", "Passer le sel est un petit service normal. Le bras devant les autres gêne."], ["Vous avez fini de manger. Où vont vos couverts ?", "Côte à côte dans l’assiette", "Sur la nappe", "Croisés dans le verre", "Un couvert utilisé ne revient jamais sur la nappe."]]
+    },
+    {
+      n: "Être invité",
+      r: [["Répondez vite à l’invitation", "Oui ou non, votre hôte doit savoir combien de personnes prévoir."], ["N’arrivez pas en avance", "Votre hôte finit peut-être de se préparer. En cas de retard, envoyez un message."], ["Apportez un petit quelque chose", "Fleurs, chocolats ou pâtisseries : l’attention compte plus que le prix."], ["Signalez vos allergies avant", "Dites aussi ce que vous ne mangez pas dès l’invitation, pas devant le plat."], ["Remerciez le lendemain", "Un court message fait toujours plaisir à la personne qui a cuisiné."]],
+      q: [["Le dîner est à 20 h. Vous êtes devant la porte à 19 h 40.", "Je fais un petit tour", "Je sonne tout de suite", "J’appelle pour qu’on se dépêche", "Vingt minutes d’avance peuvent mettre votre hôte en difficulté."], ["Vous ne mangez pas de viande. Quand le dire ?", "En acceptant l’invitation", "Quand le plat arrive", "Jamais, je laisse tout", "Prévenir tôt permet de cuisiner quelque chose pour vous."], ["Vous voulez venir avec un ami.", "Je demande avant", "Je viens avec lui, c’est une surprise", "Je préviens en arrivant", "Votre hôte a compté les places et les plats."]]
+    },
+    {
+      n: "Recevoir",
+      r: [["Donnez les informations utiles", "Date, heure, adresse, et si c’est un repas ou un simple café."], ["Accueillez à la porte", "Prenez les manteaux, proposez à boire et présentez les invités entre eux."], ["Demandez ce que chacun mange", "Pensez aux allergies, à la religion et aux goûts, sans demander de justification."], ["Proposez sans forcer", "Offrez une fois de plus, puis acceptez un non, surtout pour l’alcool."], ["Restez avec vos invités", "Un repas simple avec vous vaut mieux qu’un festin pendant que vous êtes en cuisine."]],
+      q: [["Un invité refuse un verre d’alcool.", "Je propose autre chose sans commenter", "Je demande pourquoi", "J’insiste, c’est la fête", "La raison ne regarde que cette personne."], ["Un invité casse un verre.", "Je le rassure et je ramasse", "Je dis combien il coûtait", "Je raconte l’histoire à tous", "Un bon hôte protège ses invités de la gêne."], ["Deux invités ne se connaissent pas.", "Je les présente avec un point commun", "Je les laisse deviner", "Je les place loin l’un de l’autre", "Un point commun suffit pour lancer la conversation."]]
+    },
+    {
+      n: "Téléphone",
+      r: [["Rangez-le à table", "Même posé à l’envers, il montre que votre attention est ailleurs."], ["Pas de haut-parleur en public", "Musique, vidéos et appels s’écoutent avec des écouteurs."], ["Demandez si c’est le bon moment", "Au début d’un appel, cette question laisse à l’autre le choix."], ["Demandez avant de publier une photo", "Surtout quand il y a des enfants dessus."], ["Écrivez à une heure raisonnable", "Tard le soir, un message non urgent peut attendre le matin."]],
+      q: [["Vous attendez un appel important pendant un dîner.", "Je préviens, puis je sors pour répondre", "Je réponds à table", "Je regarde l’écran toutes les minutes", "Prévenir suffit pour que personne ne se sente ignoré."], ["Vous avez une belle photo de groupe.", "Je demande avant de la publier", "Je la publie et j’identifie tout le monde", "Je la publie, puis j’enlève si on se plaint", "Chacun décide de sa propre image."], ["Un message vocal arrive dans le bus.", "J’utilise des écouteurs", "Je mets le haut-parleur doucement", "Je mets le son au maximum", "Tout le bus n’a pas besoin d’entendre, et votre ami n’a pas donné son accord."]]
+    },
+    {
+      n: "Rue et transports",
+      r: [["Laissez descendre avant de monter", "Tout le monde va plus vite, dans le bus, le métro et l’ascenseur."], ["Proposez votre place", "Aux personnes âgées, enceintes, handicapées ou avec un petit enfant."], ["Respectez la file", "Si vous n’êtes pas sûr, demandez qui est le dernier."], ["Tenez la porte", "Regardez derrière vous, et remerciez quand on le fait pour vous."], ["Sac à dos à la main", "Dans un bus plein, un sac sur le dos bouscule les autres sans qu’on le voie."]],
+      q: [["Le métro arrive et beaucoup de gens veulent sortir.", "Je me mets sur le côté", "Je monte vite pour m’asseoir", "Je reste au milieu de la porte", "On laisse sortir, puis on entre."], ["Une personne âgée refuse votre place.", "Je souris et je n’insiste pas", "Je me fâche", "Je la force à s’asseoir", "Proposer suffit. Elle est libre de dire non."], ["Vous bousculez quelqu’un sans le vouloir.", "Je dis pardon tout de suite", "Je continue, c’était un accident", "Je dis que le bus est plein", "Un pardon rapide calme presque tout."]]
+    },
+    {
+      n: "Au travail",
+      r: [["Arrivez cinq minutes avant", "Vous avez le temps de vous installer et la réunion commence à l’heure."], ["Dites bonjour à tout le monde", "À la direction comme à l’équipe de nettoyage, de la même façon."], ["Ne coupez pas la parole", "Notez votre idée et attendez la fin de la phrase."], ["Félicitez en public, critiquez en privé", "Une remarque devant les autres blesse et aide rarement."], ["Laissez la cuisine propre", "Lavez votre tasse et évitez les plats très odorants au micro-ondes."]],
+      q: [["Un collègue a fait une erreur.", "Je lui en parle seul à seul", "Je l’écris dans le groupe", "Je le dis à tout le monde sauf lui", "En privé, on peut corriger sans humilier."], ["Vous serez en retard de dix minutes.", "Je préviens dès que je le sais", "J’explique en arrivant", "J’espère qu’on ne le verra pas", "Un message permet aux autres de s’organiser."], ["On vous félicite pour un travail fait à deux.", "Je cite aussi mon collègue", "Je dis merci et je me tais", "Je dis que c’était surtout moi", "Partager le mérite donne envie de retravailler avec vous."]]
+    },
+    {
+      n: "Voisins",
+      r: [["Présentez-vous en arrivant", "Un bonjour et votre prénom facilitent tout ce qui viendra après."], ["Attention au bruit le soir", "Talons, musique et machine à laver s’entendent chez les autres."], ["Prévenez avant une fête", "Donnez l’heure de fin et votre numéro, puis respectez-les."], ["Gardez les espaces communs propres", "L’escalier et l’ascenseur ne sont ni un garage ni une poubelle."], ["Parlez avant de vous plaindre", "Une visite calme règle souvent le problème mieux qu’un mot sur la porte."]],
+      q: [["Vous faites une fête samedi.", "Je préviens les voisins et je donne l’heure de fin", "Je ne dis rien", "J’attends qu’ils se plaignent", "Un voisin prévenu est bien plus patient."], ["Votre voisin fait du bruit pour la première fois.", "Je vais lui parler calmement", "Je tape contre le mur", "J’appelle la police tout de suite", "Il ne sait peut-être pas qu’on l’entend."], ["Un voisin vous a gardé un colis.", "Je passe vite et je remercie", "Je le laisse chez lui une semaine", "Je demande qu’il me l’apporte", "Rendre service ne doit pas devenir un poids."]]
+    },
+    {
+      n: "Au restaurant",
+      r: [["Annulez si vous ne venez pas", "Une table vide est une vraie perte pour le restaurant."], ["Bonjour, s’il vous plaît, merci", "Ces mots sont pour le personnel aussi. On ne claque pas des doigts."], ["Un petit signe suffit pour appeler", "Cherchez le regard et levez légèrement la main."], ["Signalez un problème calmement", "Dites-le tout de suite et poliment, pas à la fin du repas."], ["Parlez de l’addition avant", "Décidez qui paie ou comment partager pour éviter la gêne."]],
+      q: [["Vous voulez appeler le serveur.", "Je cherche son regard et je lève la main", "Je claque des doigts", "Je crie depuis ma chaise", "Discret et respectueux, cela marche presque toujours."], ["Votre plat est froid.", "Je le dis poliment tout de suite", "Je mange tout, puis je refuse de payer", "Je me plains à haute voix", "Le restaurant peut réparer s’il le sait à temps."], ["Un ami vous invite au restaurant.", "Je reste raisonnable et je remercie", "Je prends le plus cher", "Je commande aussi pour emporter", "Regardez ce que prend la personne qui invite."]]
+    },
+    {
+      n: "Conversation",
+      r: [["Écoutez jusqu’au bout", "Écouter n’est pas attendre son tour pour parler."], ["Posez des questions ouvertes", "« Comment avez-vous commencé ? » va plus loin que « ça va ? »."], ["Évitez les questions trop privées", "Salaire, poids, mariage, enfants : laissez l’autre en parler en premier."], ["Excusez-vous simplement", "Dites ce que vous regrettez, sans ajouter « mais »."], ["Acceptez les compliments", "Un merci suffit. Inutile de se rabaisser."]],
+      q: [["Vous rencontrez un couple marié depuis longtemps.", "Je demande comment ils se sont connus", "Je demande pourquoi ils n’ont pas d’enfants", "Je demande combien ils gagnent", "Une question sur les enfants peut toucher une douleur cachée."], ["Quelle est la meilleure excuse ?", "Je regrette d’avoir oublié ton rendez-vous", "Pardon, mais tu exagères", "Désolé si tu es sensible", "Une vraie excuse parle de votre geste, pas de l’autre."], ["On vous dit : « Très belle chemise ! »", "Merci, c’est gentil", "Non, elle est vieille", "Vous mentez", "Refuser le compliment met l’autre mal à l’aise."]]
+    }
+  ],
+  w: [["Maroc", ["On enlève ses chaussures avant d’entrer au salon. Suivez votre hôte.", "Au plat commun, mangez avec la main droite et devant vous.", "Pour une visite, des pâtisseries, du thé ou du sucre font toujours plaisir."]], ["France", ["Dites bonjour en entrant dans un magasin, avant toute question.", "Pour un dîner, arriver environ 15 minutes après l’heure est bien vu.", "Gardez les mains visibles, au bord de la table, pas sur les genoux."]], ["Pologne", ["Offrez un nombre impair de fleurs, et pas de chrysanthèmes : ils font penser aux cimetières.", "Ne serrez pas la main au-dessus du seuil. Entrez d’abord.", "Proposez d’enlever vos chaussures en entrant."]], ["Espagne", ["On dîne tard, souvent après 21 h.", "Entre amis, on se salue souvent par deux bises.", "Après le repas, on reste parler à table : c’est la « sobremesa »."]], ["Royaume-Uni", ["Respectez la file, partout et toujours.", "On dit « please », « thank you » et « sorry » très souvent.", "Au pub, chacun paie une tournée à son tour."]], ["Allemagne", ["Arrivez à l’heure exacte, même entre amis.", "Le dimanche est calme : pas de perceuse ni de tondeuse.", "Regardez-vous dans les yeux en trinquant."]], ["Japon", ["Enlevez vos chaussures à l’entrée de la maison.", "Ne plantez jamais vos baguettes dans le riz : c’est un geste de funérailles.", "Pas de pourboire, et pas d’appels dans le train."]], ["États-Unis", ["Au restaurant avec service à table, laissez en général 15 à 20 % de pourboire.", "« How are you? » est souvent un simple bonjour. Répondez court.", "Laissez de l’espace entre vous et l’autre personne."]]]
+};
+C.en = {
+  ui: { tag: "Good manners, one plate at a time", tip: "Tip of the day", menu: "The lesson menu", menuS: "Read 5 rules, then answer 3 questions.", more: "Practise", game: "Set the table", gameS: "Put each item in its right place", world: "Around the world", worldS: "What people do in 8 countries", words: "Magic words", wordsS: "10 polite phrases in 4 languages", back: "Back", next: "Next", quiz: "Go to the questions", q: "Question", good: "Correct.", bad: "Not quite.", done: "Lesson finished", score: "{a} right answers out of 3", retry: "Try the questions again", home: "Back to the menu", stars: "stars", dip: "My diploma", dipS: "Get at least 2 stars in every lesson", dipReady: "Your diploma is ready", name: "Your name", save: "Save the picture", dipT: "Diploma of Good Manners", dipB: "has finished all ten lessons in good manners", pick: "Tap an item, then its place on the table.", right: "Well placed: {x}.", wrong: "Not here. Try another place.", win: "The table is perfect.", winS: "Mistakes: {e}", again: "Start again", clue: "Hint: forks on the left, knife and spoon on the right, blade towards the plate.", share: "Share the app", shareT: "I’m learning good manners with this app:", legal: "Customs change between families and regions. When unsure, watch your host and ask kindly.", here: "Place here", copied: "Link copied", listen: "Listen" },
+  items: ["Fork", "Knife", "Soup spoon", "Water glass", "Bread plate", "Napkin", "Dessert spoon"],
+  t: [
+    {
+      n: "Greetings",
+      r: [["Say hello first", "In a shop, a waiting room or a lift, a simple hello puts everyone at ease."], ["Look at the person", "Eye contact and a small smile count as much as the words."], ["Let the other person choose the contact", "Some shake hands, some kiss cheeks, some put a hand on their heart. Follow their lead."], ["Introduce people to each other", "Say both names and one small detail, so they have something to talk about."], ["Say goodbye before you leave", "Leaving without a word can feel cold, even when you are in a hurry."]],
+      q: [["You walk into a small bakery. What comes first?", "I say hello", "I ask the price", "I wait until they speak", "Hello comes before the request, especially in France."], ["You offer your hand, but the person puts theirs on their heart.", "I do the same and smile", "I keep my hand out", "I take their hand", "It is a respectful greeting. Never force contact."], ["Your friend doesn’t know your colleague. What do you say?", "Both names and one small detail", "Nothing, they’ll manage", "Only my friend’s name", "Introducing both avoids an awkward silence."]]
+    },
+    {
+      n: "At the table",
+      r: [["Wait before you start", "Begin when everyone is served or when the host gives the signal."], ["The napkin goes on your lap", "Dab your lips with it, especially before drinking. It is not a tissue."], ["From the outside in", "With several forks and knives, start with those farthest from the plate."], ["Mouth closed, small bites", "Swallow before you speak. Nobody minds a pause."], ["Cutlery side by side at the end", "Laid together on the plate, it says you have finished."]],
+      q: [["There are two forks on the left. Which one first?", "The outside one", "The one next to the plate", "The biggest one", "Work from the outside towards the plate, course by course."], ["The salt is far from you.", "I ask someone to pass it", "I reach across my neighbour", "I get up to take it", "Passing the salt is a normal favour. Reaching across people is not."], ["You have finished eating. Where does your cutlery go?", "Side by side on the plate", "On the tablecloth", "Crossed in the glass", "Used cutlery never goes back on the cloth."]]
+    },
+    {
+      n: "Being a guest",
+      r: [["Answer the invitation quickly", "Yes or no, your host needs to know how many people to expect."], ["Don’t arrive early", "Your host may still be getting ready. If you are late, send a message."], ["Bring a little something", "Flowers, chocolates or pastries. The thought matters more than the price."], ["Mention allergies in advance", "Say what you don’t eat when you accept, not when the dish arrives."], ["Say thank you the next day", "A short message always pleases the person who cooked."]],
+      q: [["Dinner is at 8. You are at the door at 7:40.", "I take a short walk", "I ring straight away", "I call to hurry them up", "Twenty minutes early can put your host in difficulty."], ["You don’t eat meat. When do you say so?", "When I accept the invitation", "When the dish arrives", "Never, I just leave it", "Early notice lets them cook something for you."], ["You want to bring a friend.", "I ask first", "I bring them as a surprise", "I mention it when we arrive", "Your host has counted seats and plates."]]
+    },
+    {
+      n: "Hosting",
+      r: [["Give the useful details", "Date, time, address, and whether it is a meal or just coffee."], ["Welcome people at the door", "Take coats, offer a drink and introduce guests to each other."], ["Ask what everyone eats", "Think of allergies, religion and taste, without asking for reasons."], ["Offer, don’t push", "Offer once more, then accept a no, especially with alcohol."], ["Stay with your guests", "A simple meal with you beats a feast while you are stuck in the kitchen."]],
+      q: [["A guest says no to alcohol.", "I offer something else, no comment", "I ask why", "I insist, it’s a party", "The reason is nobody else’s business."], ["A guest breaks a glass.", "I reassure them and clean up", "I say how much it cost", "I tell everyone the story", "A good host protects guests from embarrassment."], ["Two guests don’t know each other.", "I introduce them with something in common", "I let them guess", "I seat them far apart", "One thing in common is enough to start talking."]]
+    },
+    {
+      n: "Phone",
+      r: [["Put it away at the table", "Even face down, it shows that your attention is elsewhere."], ["No loudspeaker in public", "Music, videos and calls are for headphones."], ["Ask if it is a good time", "At the start of a call, this gives the other person a choice."], ["Ask before posting a photo", "Especially when there are children in it."], ["Write at a reasonable hour", "Late at night, a message that isn’t urgent can wait until morning."]],
+      q: [["You expect an important call during dinner.", "I tell people, then step out to answer", "I answer at the table", "I check the screen every minute", "A quick warning means nobody feels ignored."], ["You have a nice group photo.", "I ask before posting it", "I post it and tag everyone", "I post it and remove it if they complain", "Everyone decides about their own image."], ["A voice message arrives on the bus.", "I use headphones", "I play it quietly on the speaker", "I turn the volume right up", "The bus doesn’t need to hear it, and your friend didn’t agree to that."]]
+    },
+    {
+      n: "Street and transport",
+      r: [["Let people off before you get on", "It is faster for everyone, on the bus, the metro and in the lift."], ["Offer your seat", "To older, pregnant or disabled people, or someone with a small child."], ["Respect the queue", "If you are not sure, ask who is last."], ["Hold the door", "Look behind you, and say thanks when someone does it for you."], ["Take your backpack off", "On a full bus, it bumps people without you seeing it."]],
+      q: [["The metro arrives and many people want to get off.", "I stand to the side", "I rush in to get a seat", "I stay in the middle of the door", "Let people out, then go in."], ["An older person refuses your seat.", "I smile and leave it there", "I get annoyed", "I make them sit down", "Offering is enough. They are free to say no."], ["You bump into someone by accident.", "I say sorry straight away", "I keep going, it was an accident", "I say the bus is full", "A quick sorry calms almost everything."]]
+    },
+    {
+      n: "At work",
+      r: [["Arrive five minutes early", "You have time to settle in and the meeting starts on time."], ["Say hello to everyone", "To the director and the cleaning team, in the same way."], ["Don’t interrupt", "Write your idea down and wait for the end of the sentence."], ["Praise in public, criticise in private", "A remark in front of others hurts and rarely helps."], ["Leave the kitchen clean", "Wash your cup and avoid strong-smelling food in the microwave."]],
+      q: [["A colleague made a mistake.", "I talk to them alone", "I write it in the group chat", "I tell everyone except them", "In private you can correct without humiliating."], ["You will be ten minutes late.", "I say so as soon as I know", "I explain when I arrive", "I hope nobody notices", "A message lets the others adapt."], ["You are praised for work done by two people.", "I name my colleague too", "I say thanks and stop there", "I say it was mostly me", "Sharing credit makes people want to work with you again."]]
+    },
+    {
+      n: "Neighbours",
+      r: [["Introduce yourself when you move in", "A hello and your first name make everything after that easier."], ["Watch the noise in the evening", "Heels, music and the washing machine can be heard next door."], ["Warn people before a party", "Give the finishing time and your number, then keep your word."], ["Keep shared spaces clean", "The stairs and lift are not a garage or a bin."], ["Talk before you complain", "A calm visit often works better than a note on the door."]],
+      q: [["You are having a party on Saturday.", "I tell the neighbours and give the finishing time", "I say nothing", "I wait for complaints", "A neighbour who was warned is far more patient."], ["Your neighbour is noisy for the first time.", "I go and talk calmly", "I bang on the wall", "I call the police at once", "They may not know you can hear them."], ["A neighbour kept a parcel for you.", "I collect it soon and say thanks", "I leave it there for a week", "I ask them to bring it to me", "A favour should not become a burden."]]
+    },
+    {
+      n: "Restaurant",
+      r: [["Cancel if you are not coming", "An empty table is a real loss for the restaurant."], ["Hello, please, thank you", "These words are for the staff too. Never snap your fingers."], ["A small sign is enough", "Catch their eye and raise your hand slightly."], ["Report a problem calmly", "Say it straight away and politely, not at the end of the meal."], ["Talk about the bill first", "Decide who pays or how to split, to avoid an awkward moment."]],
+      q: [["You want to call the waiter.", "I catch their eye and raise my hand", "I snap my fingers", "I shout from my chair", "Discreet and respectful, and it nearly always works."], ["Your dish is cold.", "I say so politely straight away", "I eat it all, then refuse to pay", "I complain loudly", "The restaurant can fix it if it knows in time."], ["A friend is paying for your meal.", "I order reasonably and say thanks", "I take the most expensive dish", "I order extra to take home", "Look at what the person paying orders."]]
+    },
+    {
+      n: "Conversation",
+      r: [["Listen to the end", "Listening is not just waiting for your turn to speak."], ["Ask open questions", "“How did you start?” goes further than “All good?”"], ["Avoid very private questions", "Salary, weight, marriage, children: let the other person bring them up."], ["Apologise simply", "Say what you regret, without adding “but”."], ["Accept compliments", "A thank you is enough. No need to put yourself down."]],
+      q: [["You meet a couple married for many years.", "I ask how they met", "I ask why they have no children", "I ask how much they earn", "A question about children can touch a hidden pain."], ["Which is the best apology?", "I’m sorry I forgot our meeting", "Sorry, but you’re exaggerating", "Sorry if you’re sensitive", "A real apology is about what you did, not about the other person."], ["Someone says: “What a lovely shirt!”", "Thank you, that’s kind", "No, it’s old", "You’re lying", "Rejecting a compliment makes the other person uncomfortable."]]
+    }
+  ],
+  w: [["Morocco", ["Shoes come off before the living room. Follow your host.", "From a shared dish, eat with your right hand and from the part in front of you.", "When visiting, pastries, tea or sugar are always welcome."]], ["France", ["Say bonjour when you enter a shop, before any question.", "For a dinner, arriving about 15 minutes after the time is fine.", "Keep your hands visible at the edge of the table, not on your lap."]], ["Poland", ["Give an odd number of flowers, and no chrysanthemums: they are linked with cemeteries.", "Don’t shake hands across the doorway. Step inside first.", "Offer to take off your shoes when you come in."]], ["Spain", ["Dinner is late, often after 9 pm.", "Friends often greet with two kisses on the cheeks.", "After the meal people stay and talk. It is called “sobremesa”."]], ["United Kingdom", ["Respect the queue, everywhere and always.", "People say please, thank you and sorry very often.", "In a pub, friends take turns to buy a round."]], ["Germany", ["Arrive exactly on time, even with friends.", "Sunday is quiet: no drilling and no lawnmower.", "Look each other in the eye when you toast."]], ["Japan", ["Take off your shoes at the entrance of a home.", "Never stand chopsticks upright in rice: it is a funeral gesture.", "No tips, and no phone calls on the train."]], ["United States", ["In a restaurant with table service, people usually tip 15 to 20%.", "“How are you?” is often just a hello. Keep the answer short.", "Leave some space between you and the other person."]]]
+};
+C.ary = {
+  ui: { tag: "الصواب والأدب، طبسيل بطبسيل", tip: "نصيحة اليوم", menu: "لائحة الدروس", menuS: "قراو 5 قواعد، ومن بعد جاوبو على 3 أسئلة.", more: "تدرّبو", game: "وجّدو الطبلة", gameS: "حطّو كل حاجة فبلاصتها", world: "حول العالم", worldS: "شنو كيديرو الناس ف 8 بلدان", words: "الكلمات السحرية", wordsS: "10 جمل مؤدبة ب 4 لغات", back: "رجوع", next: "التالي", quiz: "يلاه للأسئلة", q: "السؤال", good: "صحيح.", bad: "ماشي بالضبط.", done: "سالا الدرس", score: "{a} أجوبة صحيحة من 3", retry: "عاودو الأسئلة", home: "رجوع للائحة", stars: "نجوم", dip: "الديبلوم ديالي", dipS: "خاصكم على الأقل 2 نجوم فكل درس", dipReady: "الديبلوم ديالكم واجد", name: "السمية ديالكم", save: "سجّل الصورة", dipT: "ديبلوم حسن السلوك", dipB: "كمّل الدروس العشرة ديال الصواب والأدب", pick: "وركو على حاجة، ومن بعد على بلاصتها فالطبلة.", right: "فبلاصتها: {x}.", wrong: "ماشي هنا. جرّبو بلاصة أخرى.", win: "الطبلة واجدة مزيان.", winS: "الأخطاء: {e}", again: "من الأول", clue: "مساعدة: الفرشيطة على ليسر، الموس والمعلقة على ليمن، وحدّ الموس جهة الطبسيل.", share: "شاركو التطبيق", shareT: "كنتعلم الصواب والأدب بهاد التطبيق:", legal: "العادات كتبدّل من عائلة لعائلة ومن منطقة لمنطقة. إلا ما كنتوش متأكدين، شوفو مول الدار وسوّلو بالظرافة.", here: "حطّو هنا", copied: "تنسخ الرابط", listen: "سمعو" },
+  items: ["الفرشيطة", "الموس", "معلقة الحريرة", "كاس الما", "طبسيل الخبز", "الزيف ديال الطبلة", "معلقة الديسير"],
+  t: [
+    {
+      n: "السلام",
+      r: [["بداو نتوما بالسلام", "فالحانوت، فقاعة الانتظار ولا فالسانسور، السلام كيريّح كلشي."], ["شوفو فالشخص", "النظرة والابتسامة الصغيرة عندهم قيمة بحال الكلام."], ["خليو الآخر يختار كيفاش يسلّم", "كاين اللي كيسلّم باليد، بالوجه، ولا كيحط يدّو على قلبو. تبعوه بلا ما تزيّرو عليه."], ["عرّفو الناس على بعضياتهم", "قولو السميات بجوج ومعلومة صغيرة باش يلقاو علاش يهضرو."], ["قولو بسلامة قبل ما تمشيو", "المشية بلا كلمة كتبان باردة، واخا تكونو مزروبين."]],
+      q: [["دخلتو لمخبزة صغيرة. شنو هي الأولى؟", "كنقول السلام", "كنسوّل على الثمن", "كنتسنى حتى يهضرو معايا", "السلام كيجي قبل الطلب، خصوصا ففرنسا."], ["مدّيتو يدّكم، والشخص حطّ يدّو على قلبو.", "كندير بحالو وكنبتاسم", "كنبقى ماد يدّي", "كنشد ليه يدّو", "هادي تحية فيها احترام. ما كنفرضوش اللمس على حد."], ["صاحبكم ما كيعرفش زميلكم فالخدمة. شنو تقولو؟", "السميات بجوج ومعلومة صغيرة", "والو، يدبّرو راسهم", "غير سمية صاحبي", "ملي كتعرّفو بجوج كتهنّاو من السكات المحرج."]]
+    },
+    {
+      n: "على الطبلة",
+      r: [["تسنّاو قبل ما تبداو", "كنبداو ملي كلشي يتحط ليه ولا ملي مول الدار يقول بسم الله."], ["الزيف فوق الركابي", "مسحو به فمّكم بشوية، خصوصا قبل الشراب. ماشي ديال النيف."], ["من برّا لجهة الطبسيل", "إلا كانو بزاف ديال الفراشط والماس، بداو باللي بعيدين على الطبسيل."], ["الفم مسدود واللقمة صغيرة", "بلعو عاد هضرو. حتى واحد ما غادي يلومكم على وقفة."], ["الفرشيطة والموس حدا بعضياتهم فاللخر", "ملي كيتحطو مجموعين فالطبسيل، معناها ساليتو."]],
+      q: [["كاينين جوج فراشط على ليسر. شمن وحدة الأولى؟", "اللي من برّا", "اللي لاصقة فالطبسيل", "الكبيرة", "كنمشيو من برّا لجهة الطبسيل، طبق بطبق."], ["الملحة بعيدة عليكم.", "كنطلب من شي واحد يمدّها ليا", "كنمدّ يدّي قدّام جاري", "كنوض نجيبها", "طلب الملحة حاجة عادية. اليد قدّام الناس كتقلق."], ["ساليتو الماكلة. فين كتحطو الفرشيطة والموس؟", "حدا بعضياتهم فالطبسيل", "فوق المنديل ديال الطبلة", "فالكاس", "الحاجة المستعملة ما كترجعش فوق الطبلة."]]
+    },
+    {
+      n: "ملي تكونو ضياف",
+      r: [["جاوبو بالزربة على العراضة", "آه ولا لا، مول الدار خاصو يعرف شحال ديال الناس."], ["ما تجيوش بكري", "يقدر مول الدار مازال كيوجّد. وإلا تعطّلتو صيفطو ميساج."], ["جيبو معاكم شي حاجة صغيرة", "ورد، شكلاط ولا حلوى. النية أهم من الثمن."], ["قولو على الحساسية من قبل", "وحتى الحاجة اللي ما كتاكلوش، قولوها ملي تقبلو العراضة، ماشي قدّام الطبق."], ["شكرو نهار اللي من بعد", "ميساج قصير ديما كيفرّح اللي طيّب."]],
+      q: [["العشا مع 8. وصلتو للباب مع 7:40.", "كندور شوية", "كنصوني دابا", "كنعيّط ليهم يزربو", "عشرين دقيقة قبل الوقت تقدر تحرج مول الدار."], ["ما كتاكلوش اللحم. إمتى تقولوها؟", "ملي كنقبل العراضة", "ملي كيجي الطبق", "عمري، كنخلي كلشي", "ملي كيعرفو بكري، كيقدرو يطيبو ليكم شي حاجة."], ["بغيتو تجيبو معاكم صاحبكم.", "كنسوّل من قبل", "كنجيبو، مفاجأة", "كنقولها ملي نوصلو", "مول الدار حسب البلايص والطباسل."]]
+    },
+    {
+      n: "ملي تعرضو الناس",
+      r: [["عطيو المعلومات المهمة", "النهار، الوقت، العنوان، واش ماكلة ولا غير قهوة."], ["استقبلو الناس فالباب", "خدو المونطوات، عرضو شي مشروب وعرّفو الضياف على بعضياتهم."], ["سوّلو شنو كياكل كل واحد", "فكّرو فالحساسية، الدين والذوق، بلا ما تطلبو تبرير."], ["عرضو بلا ما تزيّرو", "عاودو مرة وحدة، ومن بعد قبلو كلمة لا."], ["بقاو مع الضياف ديالكم", "ماكلة بسيطة معاكم حسن من زردة ونتوما فالكوزينة."]],
+      q: [["ضيف ما بغاش يشرب الشراب.", "كنعرض عليه حاجة أخرى وبلا تعليق", "كنسوّلو علاش", "كنزيّر عليه، راه حفلة", "السبب كيهمّو غير هو."], ["ضيف هرّس كاس.", "كنهدّنو وكنجمع", "كنقول ليه بشحال كان", "كنعاودها لكلشي", "مول الدار المزيان كيحمي ضيافو من الحشمة."], ["جوج ضياف ما كيتعارفوش.", "كنعرّفهم بحاجة مشتركة بيناتهم", "كنخليهم يحزرو", "كنگلّسهم بعاد على بعضياتهم", "حاجة وحدة مشتركة كافية باش تبدا الهضرة."]]
+    },
+    {
+      n: "التيليفون",
+      r: [["خبّيوه على الطبلة", "واخا يكون مقلوب، كيبيّن بلي عقلكم فبلاصة أخرى."], ["بلا هوت بارلور قدّام الناس", "الموسيقى، الفيديوهات والمكالمات بالسماعات."], ["سوّلو واش الوقت مناسب", "فبداية المكالمة، هاد السؤال كيخلي الآخر يختار."], ["طلبو الإذن قبل ما تنشرو تصويرة", "خصوصا إلا كانو فيها الدراري الصغار."], ["صيفطو فوقت معقول", "بالليل، الميساج اللي ماشي مستعجل يتسنى للصباح."]],
+      q: [["كتسنّاو مكالمة مهمة وقت العشا.", "كنعلمهم، ومن بعد كنخرج نجاوب", "كنجاوب على الطبلة", "كنشوف فالشاشة كل دقيقة", "ملي كتعلمو الناس، حتى واحد ما كيحس بلي مهمّش."], ["عندكم تصويرة زوينة ديال المجموعة.", "كنطلب الإذن قبل ما ننشرها", "كننشرها وكنطاگي كلشي", "كننشرها، وإلا تشكاو نحيّدها", "كل واحد كيقرّر فالتصويرة ديالو."], ["جاكم فوكال فالطوبيس.", "كنستعمل السماعات", "كنسمعو بشوية فالهوت بارلور", "كنطلّع الصوت كامل", "الطوبيس ما محتاجش يسمع، وصاحبكم ما وافقش على هادشي."]]
+    },
+    {
+      n: "الزنقة والطوبيس",
+      r: [["خليو الناس يهبطو قبل ما تطلعو", "كلشي كيمشي أسرع، فالطوبيس، المترو والسانسور."], ["عرضو بلاصتكم", "على الكبار فالسن، الحوامل، ذوي الإعاقة، ولا اللي معاه ولد صغير."], ["احترمو الصف", "إلا ما كنتوش متأكدين، سوّلو شكون اللخر."], ["شدّو الباب", "شوفو وراكم، وقولو شكرا ملي يديرها ليكم شي واحد."], ["حيّدو الساكادو من ظهركم", "فطوبيس عامر، كيضرب الناس بلا ما تشوفوه."]],
+      q: [["جا المترو وبزاف ديال الناس بغاو يهبطو.", "كنوقف على الجنب", "كندخل بالزربة باش نگلس", "كنبقى فوسط الباب", "كنخليو الناس يخرجو، عاد ندخلو."], ["شخص كبير فالسن ما بغاش البلاصة ديالكم.", "كنبتاسم وما كنزيّرش عليه", "كنتقلّق", "كنگلّسو بزّز", "العرض كافي. هو حرّ يقول لا."], ["ضربتو شي واحد بلا ما تقصدو.", "كنقول سمح ليا ديك الساعة", "كنكمّل طريقي، ما كنتش قاصد", "كنقول الطوبيس عامر", "سمح ليا بالزربة كتهدّن تقريبا كلشي."]]
+    },
+    {
+      n: "الخدمة",
+      r: [["وصلو خمس دقايق قبل", "كيكون عندكم الوقت تگلسو والاجتماع كيبدا فوقتو."], ["سلّمو على كلشي", "على المدير وعلى فريق النظافة، بنفس الطريقة."], ["ما تقاطعوش الهضرة", "كتبو الفكرة ديالكم وتسنّاو حتى تسالي الجملة."], ["الشكر قدّام الناس، والنقد بيناتكم", "الملاحظة قدّام الآخرين كتجرح وقليل فين كتنفع."], ["خليو الكوزينة نقية", "غسلو كاسكم وبعدو من الماكلة اللي ريحتها قوية فالميكرو أوند."]],
+      q: [["زميل دار غلطة.", "كنهضر معاه بوحدنا", "كنكتبها فالگروب", "كنقولها لكلشي من غيرو", "بيناتكم تقدرو تصلّحو بلا ما تحگرو."], ["غادي تعطّلو عشر دقايق.", "كنعلمهم غير كنعرف", "كنشرح ملي نوصل", "كنتمنى ما يشوفونيش", "الميساج كيخلي الآخرين ينظمو راسهم."], ["شكروكم على خدمة درتوها بجوج.", "كنذكر حتى زميلي", "كنقول شكرا وكنسكت", "كنقول أنا اللي درت الكثير", "ملي كتقسمو الفضل، الناس كيبغيو يعاودو يخدمو معاكم."]]
+    },
+    {
+      n: "الجيران",
+      r: [["عرّفو براسكم ملي تسكنو", "السلام والسمية ديالكم كيسهّلو كلشي من بعد."], ["ردّو البال للصداع بالليل", "الطالون، الموسيقى وماكينة الصابون كيتسمعو عند الجيران."], ["علمو الناس قبل الحفلة", "عطيو وقت التسالي ونمرتكم، ووفّيو بالكلمة."], ["خليو البلايص المشتركة نقية", "الدروج والسانسور ماشي گاراج وماشي زبالة."], ["هضرو قبل ما تشكاو", "زيارة بالهدوء كتحل المشكل حسن من ورقة فالباب."]],
+      q: [["عندكم حفلة نهار السبت.", "كنعلم الجيران وكنعطي وقت التسالي", "ما كنقول والو", "كنتسنى حتى يتشكاو", "الجار اللي فخبارو كيصبر كثر."], ["جاركم دار الصداع لأول مرة.", "كنمشي نهضر معاه بالهدوء", "كندقّ على الحيط", "كنعيّط للبوليس ديك الساعة", "يقدر ما عارفش بلي كيتسمع."], ["جاركم خبّا ليكم كولي.", "كنمشي ناخدو بالزربة وكنشكرو", "كنخليه عندو سيمانة", "كنطلب منو يجيبو ليا", "المعروف ما خاصوش يولّي حمل."]]
+    },
+    {
+      n: "الريسطو",
+      r: [["لغيو الحجز إلا ما جيتوش", "الطبلة الخاوية خسارة حقيقية للريسطو."], ["السلام، عافاك، شكرا", "هاد الكلمات حتى للي خدامين. ما كنطرطقوش صباعنا."], ["إشارة صغيرة كافية", "شوفو فالسيرفور وهزّو يدّكم شوية."], ["قولو المشكل بالهدوء", "ديك الساعة وبالأدب، ماشي فاللخر ديال الماكلة."], ["هضرو على الحساب من قبل", "اتفقو شكون يخلص ولا كيفاش تقسمو، باش ما يكونش إحراج."]],
+      q: [["بغيتو تعيّطو للسيرفور.", "كنشوف فيه وكنهزّ يدّي", "كنطرطق صباعي", "كنغوّت من الكرسي", "بشوية وبالاحترام، تقريبا ديما كتخدم."], ["الطبق ديالكم بارد.", "كنقولها بالأدب ديك الساعة", "كناكلو كامل ومن بعد ما نخلصش", "كنتشكى بصوت عالي", "الريسطو يقدر يصلّح إلا عرف فالوقت."], ["صاحبكم عارض عليكم فالريسطو.", "كنطلب حاجة معقولة وكنشكرو", "كناخد أغلى حاجة", "كنطلب حتى للدار", "شوفو شنو طلب اللي عارض عليكم."]]
+    },
+    {
+      n: "الهضرة",
+      r: [["سمعو حتى للخر", "السمع ماشي هو تتسنى نوبتك باش تهضر."], ["طرحو أسئلة مفتوحة", "«كيفاش بديتي؟» كتوصّل بعيد كثر من «لاباس؟»."], ["بعدو من الأسئلة الخاصة بزاف", "الصالير، الوزن، الزواج، الولاد: خليو الآخر يبدا بها."], ["اعتذرو ببساطة", "قولو على شنو ندمتو، بلا ما تزيدو «ولكن»."], ["قبلو المجاملة", "شكرا كافية. ما كاين لاش تنقصو من راسكم."]],
+      q: [["تلاقيتو مع زوج مزوجين هادي سنين.", "كنسوّلهم كيفاش تعارفو", "كنسوّلهم علاش ما عندهمش الولاد", "كنسوّلهم شحال كيربحو", "السؤال على الولاد يقدر يقيس جرح مخبّي."], ["شنو هو أحسن اعتذار؟", "سمح ليا نسيت الموعد ديالنا", "سمح ليا، ولكن راك كتبالغ", "سمح ليا إلا كنتي حسّاس", "الاعتذار الحقيقي كيهضر على الفعل ديالكم، ماشي على الآخر."], ["قالو ليكم: «القاميجة زوينة!»", "شكرا، الله يحفظك", "لا، راها قديمة", "كتكذب عليا", "ملي كترفضو المجاملة، الآخر كيحس بالحرج."]]
+    }
+  ],
+  w: [["المغرب", ["كنحيدو الصباط قبل الصالون. تبعو مول الدار.", "فالطبسيل المشترك، كلو باليد ليمن ومن قدّامكم.", "فالزيارة، الحلوى، أتاي ولا السكر ديما كيفرّحو."]], ["فرنسا", ["قولو bonjour ملي تدخلو للحانوت، قبل أي سؤال.", "فالعشا، الوصول بشي 15 دقيقة من بعد الوقت مقبول.", "خليو يدّيكم باينين على جنب الطبلة، ماشي على الركابي."]], ["بولونيا", ["هديو عدد فردي ديال الورد، وبلا أقحوان: كيفكّر فالمقابر.", "ما تسلّموش باليد فوق العتبة. دخلو بعدا.", "عرضو تحيدو الصباط ملي تدخلو."]], ["إسبانيا", ["كيتعشاو معطلين، بزاف المرات من بعد 9 ديال الليل.", "الصحاب غالبا كيسلّمو بجوج بوسات فالوجه.", "من بعد الماكلة كيبقاو يهضرو على الطبلة: «سوبريميسا»."]], ["بريطانيا", ["احترمو الصف، فكل بلاصة وديما.", "كيقولو please و thank you و sorry بزاف.", "فالپوب، كل واحد كيخلص الدور ديالو على الصحاب."]], ["ألمانيا", ["وصلو فالوقت بالضبط، حتى مع الصحاب.", "نهار الحد هادئ: بلا شنيول وبلا ماكينة الربيع.", "شوفو فعينين بعضياتكم ملي تقرعو الكيسان."]], ["اليابان", ["حيدو الصباط فالدخلة ديال الدار.", "عمركم ما تغرسو العويدات فالروز: هادي حركة ديال الجنازة.", "بلا بوربوار، وبلا مكالمات فالتران."]], ["أمريكا", ["فالريسطو اللي فيه السيرفور، غالبا كيخليو بوربوار من 15 حتى 20%.", "«How are you?» غالبا غير سلام. جاوبو باختصار.", "خليو شوية المسافة بينكم وبين الآخر."]]]
+};
+C.pl = {
+  ui: { tag: "Dobre maniery, talerz po talerzu", tip: "Rada dnia", menu: "Menu lekcji", menuS: "Przeczytaj 5 zasad, a potem odpowiedz na 3 pytania.", more: "Ćwiczenia", game: "Nakryj do stołu", gameS: "Połóż każdą rzecz na swoim miejscu", world: "Dookoła świata", worldS: "Zwyczaje w 8 krajach", words: "Magiczne słowa", wordsS: "10 uprzejmych zwrotów w 4 językach", back: "Wróć", next: "Dalej", quiz: "Przejdź do pytań", q: "Pytanie", good: "Dobrze.", bad: "Nie całkiem.", done: "Lekcja ukończona", score: "Dobre odpowiedzi: {a} z 3", retry: "Powtórz pytania", home: "Wróć do menu", stars: "gwiazdki", dip: "Mój dyplom", dipS: "Zdobądź co najmniej 2 gwiazdki w każdej lekcji", dipReady: "Twój dyplom jest gotowy", name: "Imię i nazwisko", save: "Zapisz obraz", dipT: "Dyplom savoir-vivre’u", dipB: "– ukończone wszystkie dziesięć lekcji dobrych manier", pick: "Dotknij przedmiotu, a potem jego miejsca na stole.", right: "Dobre miejsce: {x}.", wrong: "Nie tutaj. Spróbuj w innym miejscu.", win: "Stół nakryty idealnie.", winS: "Błędy: {e}", again: "Jeszcze raz", clue: "Podpowiedź: widelce po lewej, nóż i łyżka po prawej, ostrze w stronę talerza.", share: "Udostępnij aplikację", shareT: "Uczę się dobrych manier z tą aplikacją:", legal: "Zwyczaje różnią się w zależności od rodziny i regionu. W razie wątpliwości obserwuj gospodarzy i grzecznie zapytaj.", here: "Połóż tutaj", copied: "Link skopiowany", listen: "Posłuchaj" },
+  items: ["Widelec", "Nóż", "Łyżka do zupy", "Szklanka na wodę", "Talerzyk na pieczywo", "Serwetka", "Łyżeczka deserowa"],
+  t: [
+    {
+      n: "Powitania",
+      r: [["Zacznij od „dzień dobry”", "W sklepie, poczekalni czy windzie zwykłe „dzień dobry” rozluźnia atmosferę."], ["Patrz na rozmówcę", "Kontakt wzrokowy i lekki uśmiech znaczą tyle co słowa."], ["Pozwól wybrać formę powitania", "Jedni podają rękę, inni całują w policzek albo kładą dłoń na sercu. Dostosuj się."], ["Przedstaw sobie ludzi", "Podaj oba imiona i jeden szczegół, żeby mieli o czym rozmawiać."], ["Pożegnaj się przed wyjściem", "Wyjście bez słowa wydaje się chłodne, nawet w pośpiechu."]],
+      q: [["Wchodzisz do małej piekarni. Co najpierw?", "Mówię „dzień dobry”", "Pytam o cenę", "Czekam, aż ktoś się odezwie", "Powitanie jest przed prośbą, zwłaszcza we Francji."], ["Podajesz rękę, a druga osoba kładzie dłoń na sercu.", "Robię to samo z uśmiechem", "Dalej trzymam wyciągniętą rękę", "Chwytam jej dłoń", "To pełne szacunku powitanie. Kontaktu się nie wymusza."], ["Twój znajomy nie zna osoby z twojej pracy. Co mówisz?", "Oba imiona i jeden szczegół", "Nic, poradzą sobie", "Tylko imię znajomego", "Przedstawienie obojga pozwala uniknąć niezręcznej ciszy."]]
+    },
+    {
+      n: "Przy stole",
+      r: [["Poczekaj z jedzeniem", "Zacznij, gdy wszyscy mają jedzenie lub gdy gospodarze dadzą znak."], ["Serwetka na kolana", "Delikatnie wytrzyj nią usta, zwłaszcza przed piciem. To nie chusteczka do nosa."], ["Od zewnątrz do talerza", "Gdy sztućców jest wiele, zacznij od tych najdalej od talerza."], ["Zamknięte usta, małe kęsy", "Najpierw połknij, potem mów. Nikt nie ma pretensji o chwilę ciszy."], ["Na koniec sztućce równolegle", "Ułożone obok siebie na talerzu mówią: to już koniec."]],
+      q: [["Po lewej leżą dwa widelce. Który najpierw?", "Zewnętrzny", "Ten przy talerzu", "Największy", "Idziemy od zewnątrz do talerza, danie po daniu."], ["Sól stoi daleko od ciebie.", "Proszę o podanie", "Sięgam przed sąsiadem", "Wstaję po nią", "Podanie soli to zwykła przysługa. Sięganie przed kimś przeszkadza."], ["Koniec jedzenia. Gdzie kładziesz sztućce?", "Obok siebie na talerzu", "Na obrusie", "Skrzyżowane w szklance", "Używane sztućce nie wracają na obrus."]]
+    },
+    {
+      n: "W gościach",
+      r: [["Szybko odpowiedz na zaproszenie", "Tak czy nie: gospodarze muszą wiedzieć, ile osób przyjdzie."], ["Nie przychodź za wcześnie", "Gospodarze mogą się jeszcze szykować. Gdy się spóźniasz, napisz."], ["Przynieś drobiazg", "Kwiaty, czekoladki albo ciasto. Liczy się pamięć, nie cena."], ["Uprzedź o alergiach", "Powiedz, czego nie jesz, gdy przyjmujesz zaproszenie, a nie przy podaniu."], ["Podziękuj następnego dnia", "Krótka wiadomość zawsze ucieszy osobę, która gotowała."]],
+      q: [["Kolacja jest o 20:00. Stoisz pod drzwiami o 19:40.", "Idę na krótki spacer", "Dzwonię od razu do drzwi", "Telefonuję, żeby się pospieszyli", "Dwadzieścia minut za wcześnie może postawić gospodarzy w kłopocie."], ["Nie jesz mięsa. Kiedy o tym mówisz?", "Gdy przyjmuję zaproszenie", "Gdy danie jest na stole", "Nigdy, po prostu zostawiam", "Wcześniejsza informacja pozwala ugotować coś dla ciebie."], ["Chcesz przyjść ze znajomym.", "Najpierw pytam", "Przychodzimy razem, niespodzianka", "Mówię o tym w drzwiach", "Gospodarze policzyli miejsca i porcje."]]
+    },
+    {
+      n: "Przyjmowanie gości",
+      r: [["Podaj ważne informacje", "Data, godzina, adres i czy to posiłek, czy tylko kawa."], ["Przywitaj gości w drzwiach", "Weź płaszcze, zaproponuj coś do picia i przedstaw gości sobie."], ["Zapytaj, co kto je", "Pomyśl o alergiach, religii i gustach. Nie wymagaj wyjaśnień."], ["Proponuj, nie zmuszaj", "Zaproponuj jeszcze raz, a potem przyjmij odmowę, zwłaszcza przy alkoholu."], ["Bądź z gośćmi", "Prosty posiłek z tobą jest lepszy niż uczta, gdy siedzisz w kuchni."]],
+      q: [["Gość odmawia alkoholu.", "Proponuję coś innego bez komentarza", "Pytam dlaczego", "Nalegam, przecież to impreza", "Powód to jego prywatna sprawa."], ["Gość stłukł szklankę.", "Uspokajam i sprzątam", "Mówię, ile kosztowała", "Opowiadam o tym wszystkim", "Dobry gospodarz chroni gości przed wstydem."], ["Dwoje gości się nie zna.", "Przedstawiam ich i mówię, co ich łączy", "Niech zgadują", "Sadzam ich daleko od siebie", "Jedna wspólna rzecz wystarczy, żeby zacząć rozmowę."]]
+    },
+    {
+      n: "Telefon",
+      r: [["Schowaj go przy stole", "Nawet ekranem w dół pokazuje, że myślisz o czymś innym."], ["Bez głośnika w miejscach publicznych", "Muzyka, filmy i rozmowy tylko przez słuchawki."], ["Zapytaj, czy to dobry moment", "Na początku rozmowy daje to drugiej osobie wybór."], ["Zapytaj, zanim opublikujesz zdjęcie", "Zwłaszcza gdy są na nim dzieci."], ["Pisz o rozsądnej porze", "Późnym wieczorem niepilna wiadomość może poczekać do rana."]],
+      q: [["Podczas kolacji czekasz na ważny telefon.", "Uprzedzam, a potem wychodzę odebrać", "Odbieram przy stole", "Co minutę patrzę na ekran", "Wystarczy uprzedzić, żeby nikt nie poczuł się zignorowany."], ["Masz ładne zdjęcie grupowe.", "Pytam przed publikacją", "Publikuję i oznaczam wszystkich", "Publikuję i usuwam, gdy ktoś się skarży", "Każdy decyduje o swoim wizerunku."], ["W autobusie dostajesz wiadomość głosową.", "Używam słuchawek", "Słucham cicho na głośniku", "Ustawiam pełną głośność", "Autobus nie musi tego słyszeć, a nadawca się na to nie zgodził."]]
+    },
+    {
+      n: "Ulica i transport",
+      r: [["Najpierw wysiadający", "Tak jest szybciej dla wszystkich: w autobusie, metrze i windzie."], ["Ustąp miejsca", "Osobom starszym, w ciąży, z niepełnosprawnością lub z małym dzieckiem."], ["Szanuj kolejkę", "Gdy nie masz pewności, zapytaj, kto jest ostatni."], ["Przytrzymaj drzwi", "Spójrz za siebie i podziękuj, gdy ktoś zrobi to dla ciebie."], ["Zdejmij plecak", "W pełnym autobusie potrąca ludzi, a ty tego nie widzisz."]],
+      q: [["Przyjeżdża metro i wiele osób chce wysiąść.", "Staję z boku", "Szybko wchodzę, żeby usiąść", "Stoję na środku drzwi", "Najpierw wypuszczamy, potem wchodzimy."], ["Starsza osoba odmawia zajęcia twojego miejsca.", "Uśmiecham się i nie nalegam", "Złoszczę się", "Zmuszam ją, żeby usiadła", "Wystarczy zaproponować. Może odmówić."], ["Niechcący kogoś potrącasz.", "Od razu mówię „przepraszam”", "Idę dalej, to był przypadek", "Mówię, że autobus jest pełny", "Szybkie „przepraszam” łagodzi prawie wszystko."]]
+    },
+    {
+      n: "W pracy",
+      r: [["Bądź pięć minut wcześniej", "Zdążysz się przygotować, a spotkanie zacznie się na czas."], ["Witaj się ze wszystkimi", "Z dyrekcją i z ekipą sprzątającą tak samo."], ["Nie przerywaj", "Zapisz swój pomysł i poczekaj na koniec zdania."], ["Chwal publicznie, krytykuj prywatnie", "Uwaga przy innych boli i rzadko pomaga."], ["Zostaw czystą kuchnię", "Umyj kubek i unikaj mocno pachnących dań w mikrofalówce."]],
+      q: [["Ktoś z zespołu popełnił błąd.", "Rozmawiam z tą osobą na osobności", "Piszę o tym na czacie grupowym", "Mówię wszystkim oprócz tej osoby", "Na osobności można poprawić bez upokarzania."], ["Spóźnisz się dziesięć minut.", "Daję znać, gdy tylko to wiem", "Tłumaczę się po przyjściu", "Liczę, że nikt nie zauważy", "Wiadomość pozwala innym się zorganizować."], ["Ktoś chwali cię za pracę wykonaną we dwoje.", "Wspominam też o drugiej osobie", "Dziękuję i milczę", "Mówię, że to głównie moja zasługa", "Kto dzieli się uznaniem, z tym chce się znów pracować."]]
+    },
+    {
+      n: "Sąsiedzi",
+      r: [["Przedstaw się po przeprowadzce", "„Dzień dobry” i imię ułatwiają wszystko później."], ["Uważaj na hałas wieczorem", "Obcasy, muzykę i pralkę słychać u sąsiadów."], ["Uprzedź o imprezie", "Podaj godzinę zakończenia i swój numer, a potem dotrzymaj słowa."], ["Dbaj o części wspólne", "Klatka i winda to nie garaż ani śmietnik."], ["Porozmawiaj, zanim złożysz skargę", "Spokojna wizyta często działa lepiej niż kartka na drzwiach."]],
+      q: [["W sobotę robisz imprezę.", "Uprzedzam sąsiadów i podaję godzinę końca", "Nic nie mówię", "Czekam na skargi", "Uprzedzony sąsiad ma o wiele więcej cierpliwości."], ["Sąsiad hałasuje pierwszy raz.", "Idę spokojnie porozmawiać", "Walę w ścianę", "Od razu dzwonię na policję", "Może nie wie, że go słychać."], ["Sąsiad odebrał twoją paczkę.", "Szybko odbieram i dziękuję", "Zostawiam ją u niego na tydzień", "Proszę, żeby mi ją przyniósł", "Przysługa nie powinna stać się ciężarem."]]
+    },
+    {
+      n: "W restauracji",
+      r: [["Odwołaj rezerwację, gdy nie przyjdziesz", "Pusty stolik to prawdziwa strata dla restauracji."], ["Dzień dobry, proszę, dziękuję", "Te słowa są też dla obsługi. Nie pstrykamy palcami."], ["Wystarczy mały gest", "Złap kontakt wzrokowy i lekko unieś rękę."], ["Spokojnie zgłoś problem", "Od razu i grzecznie, a nie na koniec posiłku."], ["Wcześniej ustalcie rachunek", "Zdecydujcie, kto płaci lub jak dzielicie, żeby nie było niezręcznie."]],
+      q: [["Chcesz zawołać kelnera.", "Szukam jego wzroku i unoszę rękę", "Pstrykam palcami", "Krzyczę z krzesła", "Dyskretnie, z szacunkiem i prawie zawsze skutecznie."], ["Twoje danie jest zimne.", "Od razu grzecznie o tym mówię", "Zjadam wszystko, a potem nie chcę płacić", "Głośno narzekam", "Restauracja może to naprawić, jeśli wie na czas."], ["Ktoś zaprasza cię do restauracji i płaci.", "Zamawiam rozsądnie i dziękuję", "Biorę najdroższe danie", "Zamawiam też na wynos", "Zobacz, co zamawia osoba, która zaprasza."]]
+    },
+    {
+      n: "Rozmowa",
+      r: [["Słuchaj do końca", "Słuchanie to nie czekanie na swoją kolej."], ["Zadawaj pytania otwarte", "„Jak to się zaczęło?” daje więcej niż „co tam?”."], ["Unikaj zbyt prywatnych pytań", "Zarobki, waga, ślub, dzieci: niech druga osoba zacznie ten temat."], ["Przepraszaj prosto", "Powiedz, czego żałujesz, bez słowa „ale”."], ["Przyjmuj komplementy", "Wystarczy „dziękuję”. Nie trzeba się umniejszać."]],
+      q: [["Poznajesz parę z długim stażem małżeńskim.", "Pytam, jak się poznali", "Pytam, dlaczego nie mają dzieci", "Pytam, ile zarabiają", "Pytanie o dzieci może dotknąć ukrytego bólu."], ["Które przeprosiny są najlepsze?", "Przepraszam za to, że nie było mnie na spotkaniu", "Przepraszam, ale przesadzasz", "Przepraszam, jeśli jesteś wrażliwy", "Prawdziwe przeprosiny mówią o twoim czynie, nie o drugiej osobie."], ["Ktoś mówi: „Jaka ładna koszula!”", "Dziękuję, to miłe", "E tam, jest stara", "Kłamiesz", "Odrzucony komplement wprawia drugą osobę w zakłopotanie."]]
+    }
+  ],
+  w: [["Maroko", ["Przed wejściem do salonu zdejmuje się buty. Rób to co gospodarze.", "Ze wspólnego dania jedz prawą ręką, to, co leży przed tobą.", "Na wizytę zawsze dobre są ciastka, herbata lub cukier."]], ["Francja", ["Wchodząc do sklepu, powiedz „bonjour”, zanim o coś zapytasz.", "Na kolację można przyjść około 15 minut po czasie.", "Trzymaj dłonie na widoku, na brzegu stołu, nie na kolanach."]], ["Polska", ["Daj nieparzystą liczbę kwiatów i nie chryzantemy: kojarzą się z cmentarzem.", "Nie podawaj ręki przez próg. Najpierw wejdź.", "Zaproponuj, że zdejmiesz buty."]], ["Hiszpania", ["Kolację je się późno, często po 21.", "Znajomi często witają się dwoma pocałunkami w policzki.", "Po jedzeniu zostaje się przy stole i rozmawia. To „sobremesa”."]], ["Wielka Brytania", ["Szanuj kolejkę, wszędzie i zawsze.", "Bardzo często mówi się please, thank you i sorry.", "W pubie znajomi po kolei stawiają kolejkę."]], ["Niemcy", ["Przychodź punktualnie, nawet do znajomych.", "Niedziela jest cicha: bez wiertarki i kosiarki.", "Przy toaście patrzcie sobie w oczy."]], ["Japonia", ["Zdejmij buty przy wejściu do domu.", "Nigdy nie wbijaj pałeczek w ryż: to gest pogrzebowy.", "Bez napiwków i bez rozmów telefonicznych w pociągu."]], ["Stany Zjednoczone", ["W restauracji z obsługą zwykle zostawia się 15–20% napiwku.", "„How are you?” to często tylko powitanie. Odpowiedz krótko.", "Zachowaj trochę odległości od rozmówcy."]]]
+};
+const WORDS = [
+  ["Bonjour", "Hello", "السلام عليكم", "Dzień dobry"],
+  ["S’il vous plaît", "Please", "عافاك", "Proszę"],
+  ["Merci beaucoup", "Thank you very much", "شكرا بزاف", "Dziękuję bardzo"],
+  ["Je vous en prie", "You’re welcome", "بلا جميل", "Nie ma za co"],
+  ["Excusez-moi", "Excuse me", "سمح ليا", "Przepraszam"],
+  ["Après vous", "After you", "تفضّل", "Proszę przodem"],
+  ["Bon appétit", "Enjoy your meal", "بالصحة والراحة", "Smacznego"],
+  ["À vos souhaits", "Bless you", "يرحمك الله", "Na zdrowie"],
+  ["Félicitations", "Congratulations", "مبروك", "Gratulacje"],
+  ["Toutes mes condoléances", "My condolences", "البركة فراسك", "Moje kondolencje"]
+];
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const store = { get(k, d) {
+  try {
+    const v = JSON.parse(localStorage.getItem("sv_" + k));
+    return v == null ? d : v;
+  } catch (e) {
+    return d;
+  }
+}, set(k, v) {
+  try {
+    localStorage.setItem("sv_" + k, JSON.stringify(v));
+  } catch (e) {
+  }
+} };
+const ICON = ["👋", "🍽️", "💐", "🏠", "📱", "🚌", "💼", "🔑", "🧾", "💬"], FLAG = ["🇲🇦", "🇫🇷", "🇵🇱", "🇪🇸", "🇬🇧", "🇩🇪", "🇯🇵", "🇺🇸"];
+const m = $("#m"), esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+let lang = store.get("lang", null);
+if (!C[lang]) {
+  const n = (navigator.language || "fr").slice(0, 2);
+  lang = n === "ar" ? "ary" : C[n] ? n : "fr";
+}
+let best = store.get("best", {}), page = location.hash.slice(1);
+const framed = self !== top;
+const u = () => C[lang].ui, t = (k, v = {}) => u()[k].replace(/\{(\w)\}/g, (_, x) => v[x]);
+const stars = (n) => "<i>".concat("★".repeat(n), "</i>").concat("☆".repeat(3 - n));
+const back = () => '<button class="back" data-go="">'.concat(lang === "ary" ? "→" : "←", " ").concat(t("back"), "</button>");
+const shuffle = (a) => {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.random() * (i + 1) | 0;
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+const ready = () => ICON.every((_, i) => (best[i] || 0) >= 2);
+function home() {
+  const now = /* @__PURE__ */ new Date(), d = Math.floor((now - now.getTimezoneOffset() * 6e4) / 864e5), L = C[lang].t, r = L[d % 10].r[Math.floor(d / 10) % 5];
+  const total = ICON.reduce((s, _, i) => s + (best[i] || 0), 0);
+  m.innerHTML = '<h2 class="lead">'.concat(t("tag"), '</h2>\n  <div class="card tip"><b>').concat(t("tip"), "</b><h2>").concat(r[0], "</h2><p>").concat(r[1], '</p></div>\n  <h2 class="sec">').concat(t("menu"), '</h2><p class="sub">').concat(t("menuS"), " ").concat(total, '/30 ★</p>\n  <div class="plates">').concat(L.map((x, i) => '<button class="pl" data-go="t'.concat(i, '"><span class="disc" aria-hidden="true">').concat(ICON[i], "</span><b>").concat(x.n, '</b><span class="st" role="img" aria-label="').concat(best[i] || 0, "/3 ").concat(t("stars"), '">').concat(stars(best[i] || 0), "</span></button>")).join(""), '</div>\n  <h2 class="sec" style="margin-bottom:12px">').concat(t("more"), "</h2>\n  ").concat([["game", "🍴"], ["world", "🌍"], ["words", "✨"], ["dip", "🎓"]].map(([k, e]) => '<button class="row" data-go="'.concat(k, '"><span aria-hidden="true">').concat(e, "</span><span><b>").concat(t(k), "</b><small>").concat(k === "dip" && ready() ? t("dipReady") : t(k + "S"), "</small></span></button>")).join(""), '\n  <p class="legal">').concat(t("legal"), "</p>").concat(framed ? "" : '<button class="go alt" id="share">'.concat(t("share"), "</button>"));
+  if (!framed) $("#share").onclick = async (e) => {
+    const b = e.currentTarget, url = location.href.split("#")[0];
+    if (navigator.share) {
+      try {
+        await navigator.share({ text: t("shareT"), url });
+      } catch (x) {
+      }
+    } else {
+      try {
+        await navigator.clipboard.writeText(url);
+        b.textContent = t("copied");
+      } catch (x) {
+      }
+    }
+  };
+}
+function lesson(i) {
+  const x = C[lang].t[i];
+  m.innerHTML = "".concat(back(), '<h2 class="title"><span aria-hidden="true">').concat(ICON[i], "</span>").concat(x.n, '</h2><div class="card"><ol>').concat(x.r.map((r) => "<li><h3>".concat(r[0], "</h3><p>").concat(r[1], "</p></li>")).join(""), '</ol></div><button class="go" data-go="q').concat(i, '">').concat(t("quiz"), "</button>");
+}
+let Q = null;
+function newQuiz(i) {
+  Q = { i, k: 0, ok: 0, pick: null, end: false, ord: [0, 1, 2].map(() => shuffle([1, 2, 3])) };
+}
+function quiz(i) {
+  if (!Q || Q.i !== i) newQuiz(i);
+  if (Q.end) return result();
+  const x = C[lang].t[i], q = x.q[Q.k], p = Q.pick;
+  m.innerHTML = '<button class="back" data-go="t'.concat(i, '">').concat(lang === "ary" ? "→" : "←", " ").concat(x.n, '</button><p class="sub">').concat(t("q"), " ").concat(Q.k + 1, '/3</p><h2 class="quest">').concat(q[0], "</h2>\n  ").concat(Q.ord[Q.k].map((o) => '<button class="op '.concat(p ? o === 1 ? "y" : o === p ? "n" : "" : "", '" data-o="').concat(o, '" ').concat(p ? "disabled" : "", ">").concat(q[o], "</button>")).join(""), '\n  <div class="card fb" role="status" ').concat(p ? "" : "hidden", ">").concat(p ? "<b>".concat(t(p === 1 ? "good" : "bad"), "</b>").concat(q[4]) : "", "</div>").concat(p ? '<button class="go" id="nx">'.concat(t("next"), "</button>") : "");
+  $$(".op").forEach((b) => b.onclick = () => {
+    Q.pick = +b.dataset.o;
+    if (Q.pick === 1) Q.ok++;
+    quiz(i);
+    $("#nx").focus({ preventScroll: true });
+    $("#nx").scrollIntoView({ block: "nearest" });
+  });
+  if (p) $("#nx").onclick = () => {
+    Q.pick = null;
+    if (++Q.k > 2) {
+      Q.end = true;
+      if (Q.ok > (best[i] || 0)) {
+        best[i] = Q.ok;
+        store.set("best", best);
+      }
+    }
+    quiz(i);
+    scrollTo(0, 0);
+  };
+}
+function result() {
+  const i = Q.i;
+  m.innerHTML = '<div class="card center" style="margin-top:20px"><h2 class="lead">'.concat(t("done"), '</h2><div class="big" aria-hidden="true">').concat(stars(Q.ok), "</div><p>").concat(t("score", { a: Q.ok }), "</p></div>\n  ").concat(ready() ? '<button class="go" data-go="dip">'.concat(t("dip"), "</button>") : i < 9 ? '<button class="go" data-go="t'.concat(i + 1, '">').concat(t("next"), " : ").concat(C[lang].t[i + 1].n, "</button>") : "", '\n  <button class="go alt" id="re">').concat(t("retry"), '</button><button class="go alt" data-go="">').concat(t("home"), "</button>");
+  $("#re").onclick = () => {
+    newQuiz(i);
+    quiz(i);
+    scrollTo(0, 0);
+  };
+}
+const W = 'fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"';
+const SPOT = [[74, 92, 32, 166], [256, 92, 30, 166], [292, 92, 32, 166], [268, 14, 48, 68], [42, 14, 68, 68], [24, 112, 42, 126], [132, 18, 96, 34]];
+const DRAW = [
+  (x, y) => '<path d="M'.concat(x, " ").concat(y - 8, "V").concat(y + 70, "M").concat(x - 9, " ").concat(y - 68, "v34q0 16 9 20q9-4 9-20v-34M").concat(x, " ").concat(y - 68, 'v50" ').concat(W, "/>"),
+  (x, y) => '<path d="M'.concat(x + 5, " ").concat(y - 70, "V").concat(y + 70, '" ').concat(W, ' style="stroke-width:5"/><path d="M').concat(x + 5, " ").concat(y - 72, 'q-14 14-13 62q0 6 13 6z" fill="#fff"/>'),
+  (x, y) => '<ellipse cx="'.concat(x, '" cy="').concat(y - 48, '" rx="11" ry="20" fill="#fff"/><path d="M').concat(x, " ").concat(y - 28, "V").concat(y + 70, '" ').concat(W, ' style="stroke-width:5"/>'),
+  (x, y) => '<path d="M'.concat(x - 15, " ").concat(y - 26, 'l4 52h22l4-52z" fill="#ffffff44" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><path d="M').concat(x - 13, " ").concat(y - 4, 'l2 28h22l2-28z" fill="#9fd4ff"/>'),
+  (x, y) => '<circle cx="'.concat(x, '" cy="').concat(y, '" r="29" fill="#fff"/><circle cx="').concat(x, '" cy="').concat(y, '" r="20" fill="none" stroke="#1d3a8f" stroke-width="1.5"/><ellipse cx="').concat(x, '" cy="').concat(y, '" rx="14" ry="9" fill="#d99a4e"/><path d="M').concat(x - 6, " ").concat(y - 4, "l3 6M").concat(x + 1, " ").concat(y - 5, 'l3 6" stroke="#fff3dd" stroke-width="2" stroke-linecap="round"/>'),
+  (x, y) => '<path d="M'.concat(x - 16, " ").concat(y - 54, 'h32v108h-32z" fill="#e2574c"/><path d="M').concat(x, " ").concat(y - 54, "v108M").concat(x - 16, " ").concat(y + 44, 'h32" stroke="#fff" stroke-opacity=".6" stroke-width="1.6"/>'),
+  (x, y) => '<ellipse cx="'.concat(x - 31, '" cy="').concat(y, '" rx="13" ry="8" fill="#fff"/><path d="M').concat(x - 18, " ").concat(y, 'h58" ').concat(W, ' style="stroke-width:4.4"/>')
+];
+let G = null;
+const newGame = () => {
+  G = { left: shuffle([0, 1, 2, 3, 4, 5, 6]), put: [], sel: null, err: 0, msg: null };
+};
+function game() {
+  if (!G) newGame();
+  const it = C[lang].items, win = !G.left.length;
+  const msg = win ? "".concat(t("win"), " ").concat(t("winS", { e: G.err })) : G.msg ? G.msg[0] === "ok" ? t("right", { x: it[G.msg[1]] }) : t("wrong") + (G.err > 2 ? " " + t("clue") : "") : t("pick");
+  m.innerHTML = "".concat(back(), '<h2 class="title">').concat(t("game"), '</h2>\n  <svg id="scene" viewBox="0 0 360 276" direction="ltr"><circle cx="181" cy="172" r="69" fill="#fff"/><circle cx="181" cy="172" r="62" fill="none" stroke="#1d3a8f" stroke-width="5"/><circle cx="181" cy="172" r="45" fill="none" stroke="#1d3a8f" stroke-opacity=".35" stroke-width="1.5"/>\n  ').concat(SPOT.map(([x, y, w, h], i) => {
+    const f = G.put.includes(i);
+    return '<g class="slot '.concat(f ? "f" : "", '" data-s="').concat(i, '" ').concat(f ? 'role="img" aria-label="'.concat(it[i], '"') : 'role="button" tabindex="0" aria-label="'.concat(t("here"), " ").concat(i + 1, '"'), '><rect x="').concat(x, '" y="').concat(y, '" width="').concat(w, '" height="').concat(h, '" rx="9"/>').concat(f ? DRAW[i](x + w / 2, y + h / 2) : "", "</g>");
+  }).join(""), '</svg>\n  <p class="say" role="status">').concat(msg, '</p>\n  <div class="tray">').concat(G.left.map((i) => {
+    const [, , w, h] = SPOT[i], s = Math.max(w, h) + 14;
+    return '<button class="it" data-i="'.concat(i, '" aria-pressed="').concat(G.sel === i, '"><svg viewBox="').concat(-s / 2, " ").concat(-s / 2, " ").concat(s, " ").concat(s, '" aria-hidden="true">').concat(DRAW[i](0, 0), "</svg>").concat(it[i], "</button>");
+  }).join(""), "</div>\n  ").concat(win ? '<button class="go" id="ng">'.concat(t("again"), '</button><button class="go alt" data-go="">').concat(t("home"), "</button>") : "");
+  $$(".it").forEach((b) => b.onclick = () => {
+    G.sel = +b.dataset.i;
+    G.msg = null;
+    $$(".it").forEach((o) => o.setAttribute("aria-pressed", o === b));
+  });
+  $$(".slot:not(.f)").forEach((g) => {
+    const f = () => {
+      if (G.sel === null) return;
+      const s = +g.dataset.s;
+      if (s === G.sel) {
+        G.put.push(s);
+        G.left = G.left.filter((x) => x !== s);
+        G.msg = ["ok", s];
+        G.sel = null;
+      } else {
+        G.err++;
+        G.msg = ["no"];
+      }
+      const y = scrollY;
+      game();
+      scrollTo(0, y);
+    };
+    g.onclick = f;
+    g.onkeydown = (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        f();
+      }
+    };
+  });
+  if (win) $("#ng").onclick = () => {
+    newGame();
+    game();
+  };
+}
+function world() {
+  m.innerHTML = "".concat(back(), '<h2 class="title">').concat(t("world"), "</h2>").concat(C[lang].w.map((c, i) => '<div class="card world"><h2><span aria-hidden="true">'.concat(FLAG[i], "</span> ").concat(c[0], "</h2><ul>").concat(c[1].map((x) => "<li>".concat(x, "</li>")).join(""), "</ul></div>")).join(""), '<p class="legal">').concat(t("legal"), "</p>");
+}
+function words() {
+  const K = ["fr", "en", "ary", "pl"], TAG = ["fr-FR", "en-GB", "ar", "pl-PL"], SH = ["FR", "EN", "MA", "PL"], me = K.indexOf(lang), ord = [me, ...[0, 1, 2, 3].filter((x) => x !== me)], can = "speechSynthesis" in window;
+  m.innerHTML = "".concat(back(), '<h2 class="title">').concat(t("words"), "</h2>").concat(WORDS.map((w, i) => '<div class="card">'.concat(ord.map((k) => '<div class="wd"><small>'.concat(SH[k], '</small><span lang="').concat(TAG[k], '" dir="auto">').concat(w[k], "</span>").concat(can && k !== 2 ? '<button data-w="'.concat(i, ",").concat(k, '" aria-label="').concat(t("listen"), ": ").concat(w[k], '">🔊</button>') : "", "</div>")).join(""), "</div>")).join(""));
+  $$("[data-w]").forEach((b) => b.onclick = () => {
+    const [i, k] = b.dataset.w.split(",");
+    speechSynthesis.cancel();
+    const s = new SpeechSynthesisUtterance(WORDS[i][k]);
+    s.lang = TAG[k];
+    s.rate = 0.85;
+    speechSynthesis.speak(s);
+  });
+}
+async function diploma() {
+  if (!ready()) {
+    m.innerHTML = "".concat(back(), '<h2 class="title">').concat(t("dip"), '</h2><div class="card"><p style="margin-top:0">').concat(t("dipS"), ".</p>").concat(C[lang].t.map((x, i) => '<button class="row" data-go="t'.concat(i, '"><span aria-hidden="true">').concat(ICON[i], "</span><span><b>").concat(x.n, '</b><span class="st">').concat(stars(best[i] || 0), "</span></span></button>")).join(""), "</div>");
+    return;
+  }
+  m.innerHTML = "".concat(back(), '<h2 class="title">').concat(t("dip"), "</h2><label>").concat(t("name"), '<input id="nm" maxlength="40" autocomplete="name" dir="auto"></label><img id="dimg" alt="').concat(t("dipT"), '">').concat(framed ? "" : '<button class="go" id="sv">'.concat(t("save"), "</button>"));
+  $("#nm").value = store.get("name", "");
+  try {
+    await Promise.all(['80px "Yeseva One"', '700 80px "El Messiri"', "600 40px Figtree", "600 40px Cairo"].map((f) => document.fonts.load(f, "aé ł س")));
+  } catch (e) {
+  }
+  if (!$("#nm")) return;
+  const cv = document.createElement("canvas");
+  cv.width = 1080;
+  cv.height = 1350;
+  const paint = () => {
+    const c = cv.getContext("2d"), H = '"Yeseva One","El Messiri",serif', B = "Figtree,Cairo,sans-serif";
+    const fit = (s, y, size, f, col, max = 700) => {
+      c.fillStyle = col;
+      do {
+        c.font = "".concat(size, "px ").concat(f);
+        size -= 2;
+      } while (c.measureText(s).width > max && size > 20);
+      c.fillText(s, 540, y);
+    };
+    c.fillStyle = "#1d3a8f";
+    c.fillRect(0, 0, 1080, 1350);
+    c.textAlign = "center";
+    c.direction = lang === "ary" ? "rtl" : "ltr";
+    const ring = (r, col, w) => {
+      c.beginPath();
+      c.arc(540, 675, r, 0, 7);
+      if (w) {
+        c.strokeStyle = col;
+        c.lineWidth = w;
+        c.stroke();
+      } else {
+        c.fillStyle = col;
+        c.fill();
+      }
+    };
+    ring(510, "#fff");
+    ring(482, "#1d3a8f", 18);
+    ring(425, "#1d3a8f", 3);
+    c.fillStyle = "#c8372d";
+    c.font = "64px serif";
+    c.fillText("★ ★ ★", 540, 400);
+    fit(t("dipT"), 520, 72, H, "#1d3a8f", 740);
+    fit($("#nm").value.trim() || "…", 680, 84, H, "#141b33", 780);
+    fit(t("dipB"), 770, 36, B, "#4d5876", 760);
+    fit((/* @__PURE__ */ new Date()).toLocaleDateString({ fr: "fr-FR", en: "en-GB", ary: "ar-MA", pl: "pl-PL" }[lang], { day: "numeric", month: "long", year: "numeric" }), 850, 34, B, "#4d5876");
+    fit(NAME, 960, 46, H, "#c8372d");
+    $("#dimg").src = cv.toDataURL("image/png");
+  };
+  paint();
+  $("#nm").oninput = () => {
+    store.set("name", $("#nm").value);
+    paint();
+  };
+  if (!framed) $("#sv").onclick = () => cv.toBlob(async (b) => {
+    const f = new File([b], "diploma.png", { type: "image/png" });
+    if (navigator.canShare && navigator.canShare({ files: [f] })) {
+      try {
+        await navigator.share({ files: [f] });
+      } catch (e) {
+      }
+      return;
+    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(b);
+    a.download = "diploma.png";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5e3);
+  });
+}
+function render() {
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ary" ? "rtl" : "ltr";
+  $("#lang").value = lang;
+  const h = page, k = /^([tq])(\d)$/.exec(h);
+  if (k) (k[1] === "t" ? lesson : quiz)(+k[2]);
+  else ({ game, world, words, dip: diploma }[h] || home)();
+}
+m.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-go]");
+  if (!b) return;
+  const g = b.dataset.go;
+  if (g[0] === "q") Q = null;
+  go(g);
+});
+function show(g) {
+  page = g;
+  render();
+  scrollTo(0, 0);
+  m.focus({ preventScroll: true });
+}
+function go(g) {
+  if (g === page) return;
+  show(g);
+  try {
+    history.pushState(null, "", "#" + g);
+  } catch (e) {
+  }
+}
+addEventListener("popstate", () => show(location.hash.slice(1)));
+$("#homeLink").onclick = (e) => {
+  e.preventDefault();
+  go("");
+};
+$("#lang").onchange = (e) => {
+  lang = e.target.value;
+  store.set("lang", lang);
+  render();
+};
+render();
+
+</script>
+</body></html>
